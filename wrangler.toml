@@ -1,0 +1,12 @@
+name = "siteyonetim"
+compatibility_date = "2024-05-24"
+compatibility_flags = ["nodejs_compat"]
+
+[site]
+bucket = ".vercel/output/static"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "siteyonetim-db"
+database_id = "c8b48f81-826f-4e7e-a1f9-580afa5321b5"
+migrations_dir = "drizzle"
